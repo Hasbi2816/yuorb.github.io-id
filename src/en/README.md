@@ -44,7 +44,7 @@ features:
 
   - title: QQ
     icon: fas fa-user-group
-    details: Ithkuil group<br><a href="javascript:(function copyQQGroupCode() { const qqGroupCode = '865538600'; const textarea = document.createElement('textarea'); textarea.value = qqGroupCode; document.body.appendChild(textarea); textarea.select(); document.execCommand('copy'); document.body.removeChild(textarea); alert('Group number copied successfully'); })()">Click to copy the QQ group number</a>
+    details: <a href="#" data-copy="865538600">Click to copy the QQ group number</a>
 
   - title: Github
     icon: fab fa-github-alt
@@ -89,13 +89,13 @@ color: var(--my-bg)
 
 ::: center
 
-# *Yuorb*
+# *<IthkuilWord word="Yuorb" />*
 
 The given analysis represents the Stem 0 of √-RB- combined with Abstract Perspective, indicating “SIGNIFICATION, TRANSLATION, INTERPRETATION”; essentially encompassing the purpose of this organization.
 
-Maţřëullaitaẓa: a place where one learns to say New Ithkuil
+<IthkuilWord word="Maţřëullaitaẓa" />: a place where one learns to say New Ithkuil
 
-The endonym used to refer to this language is <q>Maţřëullait</q>, which signifies “this feedback-driven, self-sustaining, and autopoietic system that is based on linguistic communication, whose dynamic complexity generates and manifests synergistic and emergent effects and properties.”
+The endonym used to refer to this language is <IthkuilWord word="Maţřëullait" />, which signifies “this feedback-driven, self-sustaining, and autopoietic system that is based on linguistic communication, whose dynamic complexity generates and manifests synergistic and emergent effects and properties.”
 
 :::
 

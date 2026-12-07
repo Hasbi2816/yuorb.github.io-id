@@ -44,7 +44,7 @@ features:
 
   - title: QQ
     icon: fas fa-user-group
-    details: Un groupe de discussion d’Ithkuil<br><a href="javascript:(function copyQQGroupCode() { const qqGroupCode = '865538600'; const textarea = document.createElement('textarea'); textarea.value = qqGroupCode; document.body.appendChild(textarea); textarea.select(); document.execCommand('copy'); document.body.removeChild(textarea); alert('Numéro de groupe copié avec succès'); })()">Cliquez pour copier le numéro de groupe QQ</a>
+    details: Un groupe de discussion d’Ithkuil<br><a href="#" data-copy="865538600">Cliquez pour copier le numéro de groupe QQ</a>
 
   - title: Github
     icon: fab fa-github-alt
@@ -89,13 +89,13 @@ color: var(--my-bg)
 
 ::: center
 
-# *Yuorb*
+# *<IthkuilWord word="Yuorb" />*
 
 L’analyse présentée représente le Thème 0 de √-RB- combinée à la Perspective Abstraite, indiquant « SIGNIFICATION, TRADUCTION, INTERPRÉTATION », ce qui englobe essentiellement l’objectif de cette organisation.
 
-Maţřëullaitaẓa: « un lieu où l’on apprend à dire Nouvel Ithkuil »
+<IthkuilWord word="Maţřëullaitaẓa" />: « un lieu où l’on apprend à dire Nouvel Ithkuil »
 
-L’endonyme utilisé pour désigner cette langue est <q>Maţřëullait</q>, qui signifie « ce système autopoïétique, auto-entretenu et basé sur la communication linguistique, dont la complexité dynamique génère et manifeste des effets et des propriétés synergiques et émergents »
+L’endonyme utilisé pour désigner cette langue est <IthkuilWord word="Maţřëullait" />, qui signifie « ce système autopoïétique, auto-entretenu et basé sur la communication linguistique, dont la complexité dynamique génère et manifeste des effets et des propriétés synergiques et émergents »
 
 :::
 

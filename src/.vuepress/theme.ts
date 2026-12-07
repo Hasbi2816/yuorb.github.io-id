@@ -1,7 +1,7 @@
 import { defineUserConfig } from "vuepress";
 import { hopeTheme } from "vuepress-theme-hope";
-import { zhNavbar, enNavbar, jaNavbar } from "./navbar/index.ts";
-import { zhSidebar, enSidebar, jaSidebar } from "./sidebar/index.ts";
+import { zhNavbar, enNavbar, jaNavbar, esNavbar } from "./navbar/index.ts";
+import { zhSidebar, enSidebar, jaSidebar, esSidebar } from "./sidebar/index.ts";
 
 export default hopeTheme({
   hostname: "https://yuorb.github.io",
@@ -82,20 +82,20 @@ export default hopeTheme({
         editLink: "Edit this page on GitHub",
       },
     },
-    "/id/": {
+    "/es/": {
       // navbar
-      navbar: idNavbar,
+      navbar: esNavbar,
 
       // sidebar
-      sidebar: idSidebar,
+      sidebar: esSidebar,
 
-      footer: "Yuorb: Organisasi tidak resmi yang bertujuan menyediakan layanan S·T·I (Signifikansi, Terjemahan, Interpretasi) untuk bahasa Ithkuil Baru",
+      footer: "Yuorb: La organización no oficial que ofrece el servicio S·T·I (Significación, Traducción, Interpretación) para el Nuevo Ithkuil.",
 
       displayFooter: true,
 
       // page meta
       metaLocales: {
-        editLink: "Edit this page on GitHub",
+        editLink: "Edita esta página en GitHub",
       },
     },
   },
@@ -126,10 +126,9 @@ export default hopeTheme({
             },
             modal: {
               searchBox: {
-                resetButtonTitle: "清除查询条件",
-                resetButtonAriaLabel: "清除查询条件",
-                cancelButtonText: "取消",
-                cancelButtonAriaLabel: "取消",
+                clearButtonTitle: "清除查询条件",
+                clearButtonAriaLabel: "清除查询条件",
+                closeButtonAriaLabel: "取消",
               },
               startScreen: {
                 recentSearchesTitle: "搜索历史",
@@ -147,7 +146,7 @@ export default hopeTheme({
                 selectText: "选择",
                 navigateText: "切换",
                 closeText: "关闭",
-                searchByText: "搜索提供者",
+                poweredByText: "搜索提供者",
               },
               noResultsScreen: {
                 noResultsText: "无法找到相关结果",
@@ -167,10 +166,9 @@ export default hopeTheme({
             },
             modal: {
               searchBox: {
-                resetButtonTitle: "Reset",
-                resetButtonAriaLabel: "Reset",
-                cancelButtonText: "Cancel",
-                cancelButtonAriaLabel: "Cancel",
+                clearButtonTitle: "Reset",
+                clearButtonAriaLabel: "Reset",
+                closeButtonAriaLabel: "Cancel",
               },
               startScreen: {
                 recentSearchesTitle: "Recent Searches",
@@ -188,7 +186,7 @@ export default hopeTheme({
                 selectText: "Select",
                 navigateText: "Navigate",
                 closeText: "Close",
-                searchByText: "Search Provider",
+                poweredByText: "Search Provider",
               },
               noResultsScreen: {
                 noResultsText: "No ResultsText",
@@ -208,10 +206,9 @@ export default hopeTheme({
             },
             modal: {
               searchBox: {
-                resetButtonTitle: "リセット",
-                resetButtonAriaLabel: "リセット",
-                cancelButtonText: "キャンセル",
-                cancelButtonAriaLabel: "キャンセル",
+                clearButtonTitle: "リセット",
+                clearButtonAriaLabel: "リセット",
+                closeButtonAriaLabel: "キャンセル",
               },
               startScreen: {
                 recentSearchesTitle: "最近の検索",
@@ -229,7 +226,7 @@ export default hopeTheme({
                 selectText: "選択",
                 navigateText: "ナビゲート",
                 closeText: "閉じる",
-                searchByText: "検索プロバイダー",
+                poweredByText: "検索プロバイダー",
               },
               noResultsScreen: {
                 noResultsText: "結果がありません",
@@ -290,10 +287,9 @@ export default hopeTheme({
             },
             modal: {
               searchBox: {
-                resetButtonTitle: "Réinitialiser",
-                resetButtonAriaLabel: "Réinitialiser",
-                cancelButtonText: "Annuler",
-                cancelButtonAriaLabel: "Annuler",
+                clearButtonTitle: "Réinitialiser",
+                clearButtonAriaLabel: "Réinitialiser",
+                closeButtonAriaLabel: "Annuler",
               },
               startScreen: {
                 recentSearchesTitle: "Recherches récentes",
@@ -311,7 +307,7 @@ export default hopeTheme({
                 selectText: "Sélectionner",
                 navigateText: "Naviguer",
                 closeText: "Fermer",
-                searchByText: "Fournisseur de recherche",
+                poweredByText: "Fournisseur de recherche",
               },
               noResultsScreen: {
                 noResultsText: "Aucun résultat",
@@ -351,6 +347,11 @@ export default hopeTheme({
 
     // uncomment these if you want a pwa
     pwa: {
+      // 🎯 唯一正確的官方優化寫法（單位皆為 KB）：
+      // 限制普通檔案最大快取為 2MB (2048 KB)
+      maxSize: 2048,
+      // 限制圖片與 SVG 最大快取為 1MB (1024 KB)，成功將 3MB 的巨型語意圖表排除在預載快取外！
+      maxImageSize: 1024,
       favicon: "/favicon.ico",
       cacheHTML: false,
       cacheImage: false,
@@ -359,7 +360,7 @@ export default hopeTheme({
         icon: "/assets/icon/apple-icon-152.png",
         statusBarColor: "black",
       },
-      update: "hint",
+      update: "force",
       manifest: {
         "icons": [
           {
@@ -1024,5 +1025,11 @@ export default hopeTheme({
         "white",
       ],
     }
+  },
+
+  navbarLayout: {
+    start: ["Brand"],
+    center: ["Links"],
+    end: ["VariantSwitch", "Language", "Repo", "Outlook", "Search"], //
   },
 });

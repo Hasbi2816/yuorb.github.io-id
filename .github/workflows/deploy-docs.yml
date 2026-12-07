@@ -1,37 +1,32 @@
-
 name: 部署文档
 
 on:
   push:
     branches:
-      # 确保这是你正在使用的分支名称
       - main
-  workflow_dispatch: # enable manual
+  workflow_dispatch: # 支持手动触发
+
+# 🎯 必须指定写权限，避免部署卡在权限不足的问题上
+permissions:
+  contents: write
 
 jobs:
   deploy-gh-pages:
+    # 🎯 避免多次并发部署导致冲突
+    concurrency: ci-${{ github.ref }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
-          # 如果你文档需要 Git 子模块，取消注释下一行
-          # submodules: true
 
-      - name: 安装 pnpm
-        uses: pnpm/action-setup@v2
+      # 🎯 一站式完成 pnpm 11+ 与 Node.js 24 部署并自动安装依赖
+      - name: Setup pnpm & Node.js
+        uses: pnpm/setup@v2
         with:
-          version: 10
-          run_install: true
-
-
-      - name: 设置 Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: pnpm
-
+          runtime: node@24
+          cache: true
 
       - name: 构建文档
         env:
@@ -41,17 +36,5 @@ jobs:
       - name: 部署文档
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          # 这是文档部署到的分支名称
           branch: gh-pages
           folder: src/.vuepress/dist
-
-      # - name: Deploy to GitHub Pages
-      #   uses: crazy-max/ghaction-github-pages@v4
-      #   with:
-      #     # deploy to gh-pages branch
-      #     target_branch: gh-pages
-      #     # deploy the default output dir of VuePress
-      #     build_dir: src/.vuepress/dist
-      #   env:
-      #     # @see https://docs.github.com/en/actions/reference/authentication-in-a-workflow#about-the-github_token-secret
-      #     GITHUB_TOKEN: ${{ secrets.YUORB }}

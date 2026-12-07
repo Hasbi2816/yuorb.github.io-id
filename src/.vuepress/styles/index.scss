@@ -1,706 +1,390 @@
-// place your custom styles here
-
-.xiaozhong {
-	p {
-		text-align: center;
-	}
-
-	ul {
-		margin: auto;
-		width: 30%;
-	}
-}
-
-
-.table-1 {
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 3%;
-			}
-
-			&:nth-of-type(2) {
-				width: 6%;
-			}
-
-			&:nth-of-type(3) {
-				width: 6%;
-			}
-
-			&:nth-of-type(4) {
-				width: 10%;
-			}
-
-			&:nth-of-type(5) {
-				width: 6%;
-			}
-
-			&:nth-of-type(6) {
-				width: 6%;
-			}
-
-			&:nth-of-type(7) {
-				width: 6%;
-			}
-
-			&:nth-of-type(8) {
-				width: 6%;
-			}
-
-			&:nth-of-type(9) {
-				width: 6%;
-			}
-
-			&:nth-of-type(10) {
-				width: 6%;
-			}
-
-			&:nth-of-type(11) {
-				width: 6%;
-			}
-
-			&:nth-of-type(12) {
-				width: 6%;
-			}
-
-			&:nth-of-type(13) {
-				width: 6%;
-			}
-		}
-	}
-}
-
-.table-2 {
-	width: 80% !important;
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 5%;
-			}
-
-			&:nth-of-type(2) {
-				width: 5%;
-			}
-
-			&:nth-of-type(3) {
-				width: 5%;
-			}
-
-			&:nth-of-type(4) {
-				width: 5%;
-			}
-		}
-	}
-}
-
-.table-3 {
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 10%;
-			}
-
-			&:nth-of-type(2) {
-				width: 10%;
-			}
-
-			&:nth-of-type(3) {
-				width: 10%;
-			}
-
-			&:nth-of-type(4) {
-				width: 10%;
-			}
-
-			&:nth-of-type(5) {
-				width: 10%;
-			}
-		}
-
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-4 {
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 3%;
-			}
-
-			&:nth-of-type(2) {
-				width: 6%;
-			}
-
-			&:nth-of-type(3) {
-				width: 18%;
-			}
-
-			&:nth-of-type(4) {
-				width: 16%;
-			}
-		}
-
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-5 {
-	margin: auto;
-	width: 80% !important;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 20%;
-			}
-
-			&:nth-of-type(2) {
-				width: 30%;
-			}
-
-			&:nth-of-type(3) {
-				width: 30%;
-			}
-		}
-	}
-}
-
-.table-6 {
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 25%;
-			}
-
-			&:nth-of-type(2) {
-				width: 25%;
-			}
-
-			&:nth-of-type(3) {
-				width: 25%;
-			}
-		}
-
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-7 {
-	margin: auto;
-
-	table {
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-8 {
-	margin: auto;
-
-	table {
-		th.head {
-			&:first-of-type {
-				width: 3%;
-			}
-
-			&:nth-of-type(2) {
-				width: 10%;
-			}
-
-			&:nth-of-type(3) {
-				width: 15%;
-			}
-
-			&:nth-of-type(4) {
-				width: 10%;
-			}
-
-		}
-
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-9 {
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 10%;
-			}
-
-			&:nth-of-type(2) {
-				width: 15%;
-			}
-
-			&:nth-of-type(3) {
-				width: 15%;
-			}
-
-			&:nth-of-type(4) {
-				width: 15%;
-			}
-
-			&:nth-of-type(5) {
-				width: 40%;
-			}
-
-		}
-
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-10 {
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: 50%;
-			}
-
-			&:nth-of-type(2) {
-				width: 50%;
-			}
-
-		}
-
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-11 {
-	margin: auto;
-	width: 80% !important;
-
-	table {
-		td {
-			text-align: center;
-		}
-	}
-}
-
-.table-12 {
-	margin: auto;
-
-	table {
-		th {
-			&:first-of-type {
-				width: auto;
-			}
-
-			&:nth-of-type(2) {
-				width: 10%;
-			}
-
-			&:nth-of-type(4) {
-				width: 10%;
-			}
-
-			&:nth-of-type(6) {
-				width: 10%;
-			}
-
-			&:nth-of-type(4) {
-				width: 10%;
-			}
-
-			&:nth-of-type(6) {
-				width: 10%;
-			}
-
-			&:nth-of-type(7) {
-				width: 10%;
-			}
-
-		}
-
-		td {
-			text-align: center;
-
-		}
-	}
-}
-
-
-.container {
-	display: flex;
-}
-
-.col {
-	flex: 1;
-}
-
-@import url('//yuorb.github.io/assets/fonts/iosevka-term-slab-unhinted.css');
-@import url('//yuorb.github.io/assets/fonts/iosevka-etoile-unhinted.css');
-
-
-/*.gloss {
-    font-family: "Iosevka Term Slab Web";
-	transition: background var(--color-transition), color var(--color-transition);
-	margin: 0;
-    padding: 0.2rem 0.4rem;
-    border-radius: 5px;
-    background: rgba(127, 127, 127, 0.12);
-    font-size: 0.85em;
-    overflow-wrap: break-word;
-}*/
-
-@import 'https://cdn.jsdelivr.net/npm/lxgw-wenkai-tc-webfont@1.2.0/style.css';
-
-// @import url('https://google-fonts.mirrors.sjtug.sjtu.edu.cn/css2?family=Noto+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-@import url('https://fonts.font.im/css2?family=Noto+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
-@import url("https://fonts.lpsub.com/css/sarasa-gothic-sc.css");
-
-// @import url('https://google-fonts.mirrors.sjtug.sjtu.edu.cn/css2?family=Ysabeau:ital,wght@0,1;0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,1;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');
-@import url('https://fonts.font.im/css2?family=Ysabeau:ital,wght@0,1;0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,1;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Ysabeau:ital,wght@0,1;0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,1;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');
-
-// @import url('https://google-fonts.mirrors.sjtug.sjtu.edu.cn/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.font.im/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
-// @import url('https://google-fonts.mirrors.sjtug.sjtu.edu.cn/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&display=swap');
-@import url('https://fonts.font.im/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&display=swap');
-
-// @import url('https://google-fonts.mirrors.sjtug.sjtu.edu.cn/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.font.im/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
-// @import url('https://google-fonts.mirrors.sjtug.sjtu.edu.cn/css2?family=Noto+Sans+SC:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.font.im/css2?family=Noto+Sans+SC:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100;200;300;400;500;600;700;800;900&display=swap');
-
+// ==========================================
+// 1. Sass 模块与配置导入
+// ==========================================
+@use 'sass:map';
+@use 'sass:list';
+@use 'palette' as *;
+
+// ==========================================
+// 3. 原生 CSS 变量映射
+// ==========================================
 :root {
-	--examfont: 'Ysabeau', 'Andika', 'EB Garamond', 'Arsenal', "Minion 3", 'Noto Serif', "LXGW WenKai TC", serif;
-	--basefonts: 'Andika', var(--examfont), var(--font-family);
-	--cjkfonts: "Iosevka Etoile Web", "Sarasa Gothic CL", "Sarasa Gothic SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", "Noto Sans SC", STHeiti, "Microsoft YaHei", SimSun;
+  /* 字体族定义 */
+  --examfont: 'Ysabeau', 'Andika', 'EB Garamond', 'Arsenal', "Minion 3", 'Noto Serif', "LXGW WenKai TC", serif;
+  --basefonts: 'Andika', var(--examfont), var(--font-family);
+  --cjkfonts: "Iosevka Etoile Web", "Sarasa Gothic CL", "Sarasa Gothic SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", "Noto Sans SC", STHeiti, "Microsoft YaHei", SimSun;
+  --font-family-heading: #{$font-family-heading};
+  --font-family: #{$font-family};
+  --font-family-mono: #{$font-family-mono};
+
+  /* 主题与品牌色 */
+  --theme-color: #{$theme-color};
+  --vp-c-accent: #{$vp-c-accent};
+  --vp-c-accent-bg: #{$vp-c-accent-bg};
+  --vp-c-accent-hover: #{$vp-c-accent-hover};
+  --vp-c-accent-soft: #{$vp-c-accent-soft};
+
+  /* 状态与语义对比色 (Light) */
+  --del-color: #{map.get($del-color, light)};
+  --ins-color: #{map.get($ins-color, light)};
+  --warning-color: #{map.get($warning-color, light)};
+  --warning-text-color: #000000; /* 无障碍高对比文字 */
+
+  /* 组件通用抽象变量 (Light) */
+  --ic-bg-container: var(--vp-c-bg, #ffffff);
+  --ic-bg-card: var(--vp-c-bg-soft, #f6f6f7);
+  --ic-border: var(--vp-c-divider, #e2e8f0);
+  --ic-text: var(--vp-c-text-1, #2c3e50);
+  --ic-text-subtle: var(--vp-c-text-2, #888888);
+  --ic-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+  /* 辅助调色板（暗黑模式感知） */
+  --text-blue: #2563eb;
+  --text-gray: #6b7280;
 }
 
-dl.gloss {
-	display: inline-block;
-	margin: 0 0.5em 0 0;
+html[data-theme="dark"],
+:root[data-theme="dark"],
+html.dark {
+  /* 状态与语义对比色 (Dark) */
+  --del-color: #{map.get($del-color, dark)};
+  --ins-color: #{map.get($ins-color, dark)};
+  --warning-color: #{map.get($warning-color, dark)};
+  --warning-text-color: #ffffff;
 
-	dt {
-		font-weight: bold;
-		font-family: var(--basefonts);
-		font-size: larger;
-	}
+  /* 组件通用抽象变量 (Dark) */
+  --ic-bg-container: var(--vp-c-bg, #1a1a2e);
+  --ic-bg-card: var(--vp-c-bg-soft, rgba(255, 255, 255, 0.04));
+  --ic-border: var(--vp-c-divider, rgba(255, 255, 255, 0.12));
+  --ic-text: var(--vp-c-text-1, #cdd6f4);
+  --ic-text-subtle: var(--vp-c-text-2, #a6adc8);
+  --ic-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
 
-	dd {
-		margin-left: 0 !important;
-		font-size: smaller;
-		font-family: var(--font-family-mono);
-		font-feature-settings: "halt";
-	}
+  --text-blue: #60a5fa;
+  --text-gray: #9ca3af;
 }
 
-.glend {
-	font-family: var(--examfont);
-
-	q {
-		margin-left: 0em;
-		margin-right: 0em;
-	}
+// ==========================================
+// 4. 全局基础与排版样式
+// ==========================================
+body {
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }
 
-.expln {
-	margin-bottom: .75em;
-	font-family: var(--basefonts);
+h1, h2, h3, h4, h5, h6 {
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 75;
 }
 
-.indent {
-	.expln {
-		font-size: larger;
-	}
-}
+h1, h2 { font-weight: 900; }
+h3, h4 { font-weight: 700; }
 
-code {
-	font-family: var(--basefonts), var(--font-family-mono);
-	font-variant-caps: small-caps;
-	font-feature-settings: "smcp";
-	font-size: inherit;
-	font-weight: inherit;
-	margin-left: 0.1em;
-	margin-right: 0.1em;
-	padding: 0 8px;
-}
-
-q {
-	font-style: italic;
-	margin-left: 0.2em;
-	margin-right: 0.2em;
-	font-family: var(--examfont);
-}
-
-abbr {
-	font-family: var(--basefonts);
-	color: #ffffff;
-	font-weight: inherit;
-	background: #fbae17;
-	padding: 0 8px;
-	border-radius: 12px;
-	margin: 2px;
-}
-
-.parnt {
-	display: inline;
-	color: rgba(128, 128, 128, 1);
-	vertical-align: baseline !important;
-
-	&::before {
-		content: '（';
-	}
-
-	&::after {
-		content: '）';
-	}
-}
-
-/* .reveal .slides {
-	text-align: start !important;
-}
-*/
-
-strong {
-	font-weight: 900 !important;
-	// text-decoration: var(--theme-color) underline 15% !important;
-}
+strong, .t, mark { font-weight: 900; }
 
 em {
-	// text-decoration: #fbae17 wavy underline 10% !important;
-	margin: 0em 0.2em;
-	color: var(--vp-c-accent);
-	font-family: var(--cjkfonts);
-}
+  margin: 0 0.2em;
+  color: var(--vp-c-accent);
+  font-family: var(--cjkfonts);
 
-em > strong {
-    text-decoration: var(--vp-c-accent) wavy underline 10% !important;
+  & > strong {
+    text-decoration: underline wavy var(--vp-c-accent);
+    text-underline-offset: 0.2em;
+  }
 }
 
 li > em, .hint-container > p > em {
-	color: #fbae17;
+  color: var(--warning-color);
 }
 
-.t,
-mark {
-	font-weight: 900 !important;
+:not(pre) > code {
+  font-family: var(--basefonts), var(--font-family-mono);
+  font-variant-caps: small-caps;
+  font-feature-settings: "smcp";
+  font-size: 0.88em;             /* 适当等比例微调字体，契合正文高度 */
+  font-weight: inherit;
+  margin: 0 0.15em;
+  padding: 0.1em 0.35em;         /* 垂直与水平的紧凑衬垫 */
+  border-radius: 4px;
+  line-height: normal;           /* 防止继承父级大行高 */
+  vertical-align: 0.05em;        /* 微调基线，垂直精准居中 */
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
-/* .reveal[data-theme=auto] {
-    --r-main-font: var(--font-family)!important;
-    --r-heading-font: var(--font-family-heading)!important;
-} */
-
-.vp-tab-nav {
-	font-family: var(--font-family) !important;
+pre code {
+  font-variant-caps: normal;
+  font-feature-settings: normal;
+  font-family: var(--font-family-mono), monospace;
 }
 
-.reveal {
-	--r-main-font: var(--font-family) !important;
-	--r-heading-font: var(--font-family-heading) !important;
+q, i { font-family: var(--examfont); }
+q { font-style: italic; margin: 0 0.2em; }
 
-	.slides {
-		text-align: start !important;
-	}
+abbr {
+  font-family: var(--basefonts);
+  color: var(--warning-text-color, #ffffff);
+  font-weight: inherit;
+  background: var(--warning-color);
+  padding: 0 0.4em;           /* 紧凑内边距，根据字号自适应 */
+  border-radius: 0.8em;        /* 完美贴合的圆角比例 */
+  margin: 0 0.15em;            /* 微小外边距避免挤压两侧字符 */
+  display: inline-block;
+  line-height: 1.25;           /* 限制胶囊高度，不撑开上下行距 */
+  vertical-align: baseline;
 }
 
-.vue-custom-tooltip {
-	--vue-custom-tooltip-background: var(--theme-color);
-	background: var(--theme-color);
-	color: white;
-	padding: 2px 8px;
-	border-radius: 12px;
-	margin: 0px 2px;
+del, ins {
+  color: var(--ic-text);
+  padding: 0.05em 0.25em;      /* 极致紧凑的文字高亮衬垫 */
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 
-	.parnt {
-		color: rgba(255, 255, 255, 0.5);
-	}
-}
-
-.indent,
-.listo,
-.tablo {
-	margin: auto;
-	width: 90%;
-}
-
-.listo {
-	display: flex;
-	flex-direction: column;
-	flex-wrap: wrap;
-	justify-content: center;
-	align-items: flex-start;
-}
-
-.tablo {
-	display: flex;
-	flex-direction: row;
-	justify-content: space-evenly;
-	flex-wrap: wrap;
-	text-align: center;
-}
-
-h1,
-h2 {
-	font-weight: 900 !important;
-}
-
-h3,
-h4 {
-	font-weight: 800 !important;
-}
-
-h3,
-h4 {
-	font-weight: 700 !important;
-}
-
-.abc {
-
-	ol,
-	ul {
-		list-style: lower-alpha;
-	}
+  /* 解决多行折行时源码换行导致的行尾背景多余空白 */
+  white-space: pre-line;
 }
 
 del {
-	text-decoration: line-through;
-	background-color: var(--del-color);
-	color: var(--black);
-	padding: 2px;
-    border-radius: 5px;
+  text-decoration: line-through;
+  background-color: var(--del-color);
 }
 
 ins {
-	text-decoration: none;
-	background-color: var(--ins-color);
-	color: var(--black);
-	padding: 2px;
-    border-radius: 5px;
+  text-decoration: none;
+  background-color: var(--ins-color);
 }
 
+.note { color: var(--warning-color); }
 
-i {
-	font-family: var(--examfont);
+// ==========================================
+// 5. 业务专用与辅助 Class
+// ==========================================
+.xiaozhong {
+  p { text-align: center; }
+  ul { margin: auto; width: 30%; }
 }
 
-.mannaka {
-	margin: auto;
-	display: grid;
-	text-align: center;
-}
+.container { display: flex; }
+.col { flex: 1; }
 
-.center {
-	text-align: center !important;
-}
+dl.gloss {
+  display: inline-block;
+  margin: 0 0.5em 0 0;
 
-.inverted {
-	filter: invert(100%);
-}
-
-.shige {
-	margin: auto;
-	width: 80%;
-	display: flex;
-	justify-content: space-between;
-}
-
-.lr {
-	display: flex;
-	justify-content: space-between;
-	margin-bottom: .75em;
-}
-
-.left {
-	text-align: left;
-	font-family: var(--basefonts);
-}
-
-.right {
-	text-align: right;
-	font-family: var(--basefonts);
-}
-
-.gray {
-	color: lightgray;
-}
-
-.blue {
-	color: blue;
-}
-
-pre {
-	code {
-		font-variant-caps: normal !important;
-		font-feature-settings: normal !important;
-		font-family: var(--font-family-mono), monospace!important;
-	}
-}
-
-@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
-
-body {
-	font-optical-sizing: auto;
-	font-style: normal;
-	font-variation-settings:
-    "wdth" 100;
-}
-
-@import url('https://fonts.googleapis.com/css2?family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-	font-optical-sizing: auto;
-	font-style: normal;
-	font-variation-settings:
-    "wdth" 75;
+  dt {
+    font-weight: bold;
+    font-family: var(--basefonts);
+    font-size: larger;
+  }
+  dd {
+    margin-left: 0 !important;
+    font-size: smaller;
+    font-family: var(--font-family-mono);
+    font-feature-settings: "halt";
+  }
 }
 
 .glend {
-    margin-bottom: .75em;
+  font-family: var(--examfont);
+  margin-bottom: .75em;
+  q { margin: 0; }
 }
 
-.note {
-	color: var(--orange);
+.expln {
+  margin-bottom: .75em;
+  font-family: var(--basefonts);
 }
 
-caption {
-    margin-bottom: 10px;
+.indent {
+  .expln { font-size: larger; }
+}
+
+.parnt {
+  display: inline;
+  color: var(--ic-text-subtle);
+  vertical-align: baseline !important;
+  &::before { content: '（'; }
+  &::after { content: '）'; }
+}
+
+.vp-tab-nav { font-family: var(--font-family) !important; }
+
+.reveal {
+  --r-main-font: var(--font-family) !important;
+  --r-heading-font: var(--font-family-heading) !important;
+  .slides { text-align: start !important; }
+}
+
+.vue-custom-tooltip {
+  --vue-custom-tooltip-background: var(--theme-color);
+  background: var(--theme-color);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin: 0 2px;
+  .parnt { color: rgba(255, 255, 255, 0.5); }
+}
+
+.indent, .listo, .tablo {
+  margin: auto;
+  width: 90%;
+}
+
+.listo {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.tablo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.abc {
+  ol, ul { list-style: lower-alpha; }
+}
+
+.mannaka { margin: auto; display: grid; text-align: center; }
+.center { text-align: center !important; }
+
+/* 图像暗黑适配 */
+.inverted {
+  filter: invert(100%) hue-rotate(180deg);
+}
+
+.shige {
+  margin: auto;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.lr {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: .75em;
+}
+
+.left { text-align: left; font-family: var(--basefonts); }
+.right { text-align: right; font-family: var(--basefonts); }
+.gray { color: var(--text-gray); }
+.blue { color: var(--text-blue); }
+caption { margin-bottom: 10px; }
+
+// ==========================================
+// 6. 表格布局与列宽 Classes (自动编译修复)
+// ==========================================
+
+[class^="table-"] {
+  margin: auto;
+
+  table td {
+    text-align: center;
+  }
+}
+
+.table-2, .table-5, .table-11 {
+  width: 80% !important;
+}
+
+$table-column-widths: (
+  table-1:  (3%, 6%, 6%, 10%, 6%, 6%, 6%, 6%, 6%, 6%, 6%, 6%, 6%),
+  table-2:  (5%, 5%, 5%, 5%),
+  table-3:  (10%, 10%, 10%, 10%, 10%),
+  table-4:  (3%, 6%, 18%, 16%),
+  table-5:  (20%, 30%, 30%),
+  table-6:  (25%, 25%, 25%),
+  table-8:  (3%, 10%, 15%, 10%),
+  table-9:  (10%, 15%, 15%, 15%, 40%),
+  table-10: (50%, 50%),
+  table-12: (auto, 10%, null, 10%, null, 10%, 10%)
+);
+
+/* 自动遍历生成表格列宽样式，防 null 编译崩溃 */
+@each $class-name, $widths in $table-column-widths {
+  .#{$class-name} {
+    @for $i from 1 through list.length($widths) {
+      $w: list.nth($widths, $i);
+      @if $w != null {
+        table th:nth-child(#{$i}),
+        table td:nth-child(#{$i}) {
+          width: $w;
+        }
+      }
+    }
+  }
+}
+
+// ==========================================
+// 7. 导航栏与下拉菜单修补
+// ==========================================
+// 🎯 已移除旧的 ::before { content: "中文" } hack：
+//   它把所有 .vp-dropdown 第一个链接项的真实文字隐形并替换为"中文"，
+//   导致各语言工具菜单的词典入口全部错显。词典现在指向独立部署的
+//   https://yuorb.github.io/enthrirhc/（绝对 URL，避免 SPA 路由拦截）。
+
+/* ==========================================
+ * 8. 复制提示框 (Toast) 主题感知样式
+ * ========================================== */
+
+ a[data-copy] {
+  cursor: pointer;
+}
+
+.custom-copy-toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(1rem);
+  z-index: 9999;
+  padding: 0.5rem 1.25rem;
+
+  /* 完全继承既有主题变量，自动切换日夜模式 */
+  background: var(--ic-bg-container);
+  color: var(--ic-text);
+  border: 1px solid var(--ic-border);
+  box-shadow: var(--ic-shadow);
+
+  font-family: var(--font-family);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 2rem;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+
+  &.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+/* 修复标题 (h1 ~ h6) 内部使用组件时的布局与锚点符号 (¶) 错位问题 */
+h1, h2, h3, h4, h5, h6 {
+  /* 当标题带有居中样式时，确保内部元素水平紧凑并排 */
+  &.center,
+  .center & {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.25em;
+  }
+
+  /* 保证锚点 (¶) 与 IthkuilWord 在同一行垂直对齐 */
+  a.header-anchor {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 0.25em;
+  }
 }
