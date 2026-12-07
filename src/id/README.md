@@ -91,11 +91,11 @@ color: var(--my-bg)
 
 # *Yuorb*
 
-Analisis yang diberikan mewakili Batang 0 dari √-RB- yang digabungkan dengan Perspektif Abstrak, yang menunjukkan “KEMAKNAWIAN, TERJEMAHAN, INTERPRETASI”; pada dasarnya mencakup tujuan organisasi ini.
+Analisis yang diberikan mewakili Batang 0 dari √-RB- yang dipadukan dengan Perspektif Abstrak, yang menunjukkan makna “SIGNIFIKASI, TERJEMAHAN, INTERPRETASI”; pada dasarnya mencakup tujuan organisasi ini.
 
 Maţřëullaitaẓa: tempat seseorang mempelajari bahasa Ithkuil Baru
 
-Endonim yang digunakan untuk menyebut bahasa ini adalah <q>Maţřëullait</q>, yang berarti ‘sistem yang digerakkan oleh umpan balik, mandiri, dan autopoietik yang didasarkan pada komunikasi linguistik, yang kompleksitas dinamisnya menghasilkan dan mewujudkan efek dan sifat sinergis dan muncul’.
+Endonim yang digunakan untuk menyebut bahasa ini adalah <i>Maţřëullait</i>, yang berarti ‘sistem yang digerakkan oleh umpan balik, mandiri, dan autopoietik yang didasarkan pada komunikasi linguistik, yang kompleksitas dinamisnya menghasilkan dan mewujudkan efek dan sifat sinergis dan muncul’.
 
 :::
 
