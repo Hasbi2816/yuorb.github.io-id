@@ -19,7 +19,7 @@ export const enNavbar = navbar([
         link: "https://chromonym.github.io/ithkapp/",
       },
       {
-        text: "Perlengkapan Serbaguna Ithkuil",
+        text: "Perlengkapan Ithkuil Serbaguna",
         icon: "fas fa-pen",
         link: "https://v8.zsnout.com/ithkuil/kit",
       },
