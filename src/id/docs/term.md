@@ -36,13 +36,13 @@ List taken from src/ja/docs/term.md
 * <q>hentian glotal</q> glottal stop
 * <q>Vokal Epentetik</q> Epenthetic Vowel
 * <q>bersuara</q> voiced
-* <q>nirsuara</q> voiceless
+* <q>takbersuara</q> voiceless
 * <q>kontinuan</q> continuant
-* <q>getar apiko-alveolar</q> apico-alveolar trill
+* <q>geletar apikoalveolar</q> apico-alveolar trill
 * <q>antarvokal</q> intervocalic
-* <q>gesek</q> affricate
+* <q>afrikat</q> affricate
 * <q>plosif</q> plosive
-* <q>geser</q> fricative
+* <q>frikatif</q> fricative
 * <q>sibilan</q> sibilant
 * <q>kontinuan sibilan</q> sibilant continuant
 * <q>Geminasi</q> Gemination
