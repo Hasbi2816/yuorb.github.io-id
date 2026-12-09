@@ -11,8 +11,10 @@ Preferensi glos yang akan terus digunakan adalah
     <dd>[root]</dd>
     <dd>[glos lengkap dengan akar yang diterjemahkan]</dd>
 </dl>
-<div class="glend"><q>[terjemahan asli bahasa Inggris dengan keterangan tambahan dipindahkan dan diterjemahkan ke terjemahan bahasa Indonesia]</q></div>
-<div class="expln">[terjemahan bahasa Indonesia]</div>
+<div class="glend"><i>[terjemahan asli bahasa Inggris dengan keterangan tambahan dipindahkan dan diterjemahkan ke terjemahan bahasa Indonesia]</i></div>
+<div class="expln">‘[terjemahan bahasa Indonesia]’</div>
+
+- Hasbi2816, 9 December 2026 (revision)
 
 Pengecualian berlaku jika akar telah disebutkan sebelumnya seperti contoh kucing dan bentuk bola.
 
